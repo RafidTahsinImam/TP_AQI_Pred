@@ -1,0 +1,9 @@
+,PM2.5 tomorrow,PM2.5 today,PM2.5 7-day mean,Temperature tomorrow,Humidity tomorrow,Rain tomorrow,Wind speed tomorrow,Pressure tomorrow
+PM2.5 tomorrow,1.0,0.91,0.87,-0.67,-0.66,-0.74,-0.55,0.78
+PM2.5 today,0.91,1.0,0.91,-0.66,-0.65,-0.7,-0.48,0.77
+PM2.5 7-day mean,0.87,0.91,1.0,-0.71,-0.66,-0.7,-0.43,0.82
+Temperature tomorrow,-0.67,-0.66,-0.71,1.0,0.27,0.45,0.33,-0.8
+Humidity tomorrow,-0.66,-0.65,-0.66,0.27,1.0,0.81,0.33,-0.56
+Rain tomorrow,-0.74,-0.7,-0.7,0.45,0.81,1.0,0.46,-0.68
+Wind speed tomorrow,-0.55,-0.48,-0.43,0.33,0.33,0.46,1.0,-0.52
+Pressure tomorrow,0.78,0.77,0.82,-0.8,-0.56,-0.68,-0.52,1.0

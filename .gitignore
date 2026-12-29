@@ -1,6 +1,15 @@
+# Secrets: never commit API keys
+.env
+.env.*
+!.env.example
+
+# Python
 .venv/
-data/
 __pycache__/
 .ipynb_checkpoints/
+
+# Data is downloaded by the scripts in src/
+data/
+
+# macOS
 .DS_Store
-/Users/rafidtahsinimam/Projects/TP_AQI_Pred/.env
