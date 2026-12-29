@@ -3,3 +3,4 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+/Users/rafidtahsinimam/Projects/TP_AQI_Pred/.env
